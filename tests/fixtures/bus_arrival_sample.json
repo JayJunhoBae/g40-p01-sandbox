@@ -1,0 +1,20 @@
+{
+  "_note": "가짜 데이터. LTA DataMall BusArrival 응답 형식을 흉내 냄",
+  "BusStopCode": "00000",
+  "Services": [
+    {
+      "ServiceNo": "15",
+      "Operator": "XXX",
+      "NextBus":  {"EstimatedArrival": "2026-12-20T08:03:30+08:00", "Load": "SEA", "Feature": "WAB", "Type": "SD"},
+      "NextBus2": {"EstimatedArrival": "2026-12-20T08:12:10+08:00", "Load": "SDA", "Feature": "WAB", "Type": "DD"},
+      "NextBus3": {"EstimatedArrival": "", "Load": "", "Feature": "", "Type": ""}
+    },
+    {
+      "ServiceNo": "43",
+      "Operator": "XXX",
+      "NextBus":  {"EstimatedArrival": "2026-12-20T07:59:50+08:00", "Load": "LSD", "Feature": "", "Type": "SD"},
+      "NextBus2": {"EstimatedArrival": "", "Load": "", "Feature": "", "Type": ""},
+      "NextBus3": {"EstimatedArrival": "", "Load": "", "Feature": "", "Type": ""}
+    }
+  ]
+}
